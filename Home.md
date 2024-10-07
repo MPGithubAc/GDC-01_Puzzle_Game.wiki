@@ -1,4 +1,4 @@
-# GDC-01_Puzzle_Game, CS-3023
+# GDC-01_Puzzle_Game: Grav-boxing, CS-3023
 
 ## Title: Grav-Boxing
 
